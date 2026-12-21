@@ -13,6 +13,8 @@
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
 </p>
 
+<p align="center"><img src="docs/demo.png" alt="leakhound scan --history finding a Stripe key and a Slack webhook that were deleted from the code but are still in git history" width="860"></p>
+
 ---
 
 A developer commits a Stripe key and a Slack webhook. A day later they notice, move both to environment variables and
