@@ -1,0 +1,8 @@
+- id: leakhound
+  name: LeakHound - block commits that add credentials
+  description: Scans only the lines this commit adds; masked output, no secrets printed.
+  entry: leakhound scan --staged
+  language: python
+  pass_filenames: false
+  always_run: true
+  stages: [pre-commit]
