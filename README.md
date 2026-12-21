@@ -220,7 +220,7 @@ python scripts/benchmark.py
 python scripts/demo.py
 ```
 
-CI runs the suite on Ubuntu, Windows and macOS with Python 3.10 and 3.13, plus types, lint, the benchmark and the
+CI runs the suite on Ubuntu and Windows with Python 3.10 and 3.13, plus types, lint, the benchmark and the
 dogfood scan of this repository's own history.
 
 The test suite contains no credential-shaped string: every fake key is assembled at runtime from a prefix and random
